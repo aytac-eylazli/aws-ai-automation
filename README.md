@@ -1,4 +1,4 @@
-# AWS AI Automation
+# aws-serverless-receipt-processor
 
 ## Project Overview
 
